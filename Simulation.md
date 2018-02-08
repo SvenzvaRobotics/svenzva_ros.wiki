@@ -1,0 +1,38 @@
+# Running Revel in ROS simulation
+This section covers the primary methods for running Revel in a simulated environment. Simulated environments are only as good as their physical model of the world. Its difficult to model the internal physics of motors and dynamic systems due to latent variables (friction, viscosity, etc). 
+
+However, simulation is useful for testing programs quickly, limiting potentially dangerous movements to simulation. It is also useful as a familiarity tool.
+
+## MoveIt!
+In this tutorial we'll launch the MoveIt! stack demonstration in stand-alone simulation mode.
+
+With the `svenzva_ros` stack installed, launch the `svenzva_moveit` demo file in simulation mode with:
+    roslaunch svenzva_moveit demo.launch simulation:=true
+
+This launches MoveIt! and opens a RViz window with MoveIt!'s planning plugins. This is what the RViz window looks like.
+
+<img src="http://svenzva.com/wp-content/uploads/2018/02/moveit_rviz_open.png" width="700">
+
+We see the arm in its `all-zero` configuration. Next we can try invoking MoveIt! to make a plan. Click the `Planning` tab.
+
+<img src="http://svenzva.com/wp-content/uploads/2018/02/moveit_rviz_switch_tab.png" width="700">
+
+We can move the arm by clicking and dragging the blue interactive marker near the robot's gripper. You'll see the robot in orange follow the marker around. That is the target goal position that MoveIt! will solve for. You can see the current state of the robot in semi-opaque white.
+
+Once you're ready to plan to the new pose, click the `Plan` button.
+
+<img src="http://svenzva.com/wp-content/uploads/2018/02/moveit_rviz_planning.png" width="700">
+
+If MoveIt! was able to plan successfully, you'll see an outline of the path the arm will take.
+
+<img src="http://svenzva.com/wp-content/uploads/2018/02/planning.gif" width="700">
+
+Finally, we can make the arm actually move to that pose by clicking the `Execute` button. This will make the simulated arm follow the plan MoveIt! generated.
+
+<img src="http://svenzva.com/wp-content/uploads/2018/02/moveit_rviz_execute_plan.png" width="700">
+
+### Conclusion
+The steps for running MoveIt! when the arm is connected are very similar. Running any MoveIt! plans in simulation will translate 1-1 on the real robot, because this simulation does not attempt to emulate dynamics- only kinematics. 
+
+## Gazebo
+Gazebo is a powerful simulator that attempts to emulate physics and system dynamics more completely.
