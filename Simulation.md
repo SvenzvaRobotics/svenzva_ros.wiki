@@ -34,5 +34,7 @@ Finally, we can make the arm actually move to that pose by clicking the `Execute
 ### Conclusion
 The steps for running MoveIt! when the arm is connected are very similar. Running any MoveIt! plans in simulation will translate 1-1 on the real robot, because this simulation does not attempt to emulate dynamics- only kinematics. 
 
+You can launch this demo and also control MoveIt! programmatically, ie without needing to specify poses & planning by hand. Instead, you can use the forward and inverse kinematic services exposed by MoveIt!. For more information on this, check out MoveIt! [documentation](http://moveit.ros.org/documentation/).
+
 ## Gazebo
 Gazebo is a powerful simulator that attempts to emulate physics and system dynamics more completely.
