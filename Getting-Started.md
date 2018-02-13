@@ -8,7 +8,7 @@ Questions or issues about software should be handled through GitHub issues with 
 [Support Center](https://svenzva.com/support/).
 
 ### Running the in simulated environments
-If you do not yet have a physical robot, or want to test your code in a risk-free way, trying running the Revel stack in simulation. You can find details on how to do that [here](https://github.com/SvenzvaRobotics/svenzva_ros/wiki/Simulation).
+If you do not yet have a physical robot, or want to test your code in a risk-free way, trying running the Revel stack in simulation. You can find details on how to do that [here](https://github.com/SvenzvaRobotics/svenzva_ros/wiki/Simulation-with-Gazebo-and-MoveIt!).
 
 ### Running the physical robot
 With the robot plugged in via USB, bring up ROS with 
