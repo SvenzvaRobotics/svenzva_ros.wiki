@@ -10,7 +10,7 @@ To control Revel in Gazebo, we use `ros_control` which can be used both in Gazeb
 
 To launch a Gazebo simulation, run  
 
-     roslaunch svenzva_description gazebo.launch run_trajectory:=false
+     roslaunch svenzva_simulation gazebo_ros_control.launch run_trajectory:=false
 
 Which will bring up Gazebo simulator and `ros_control` controllers. With `run_trajectory` set to `false`, each joint is running a position controller. We can check on the state of the first motor with 
 
@@ -60,11 +60,11 @@ You can launch this demo and also control MoveIt! programmatically, ie without n
 ## Gazebo + MoveIt!
 We can run Gazebo with MoveIt! if we load the correct controllers through `ros_control`, which we do through the `run_trajectory` argument. This time, bring up Gazebo with
 
-    roslaunch svenzva_description gazebo.launch
+    roslaunch svenzva_simulation gazebo_ros_control.launch
 
 Now instead of position controllers, a single trajectory controller is brought up for the whole arm. In a separate terminal we can bring up MoveIt! with
 
-    roslaunch svenzva_moveit gazebo_demo.launch
+    roslaunch svenzva_simulation moveit_demo.launch
 
 This launches the same MoveIt! RViz demo as MoveIt tutorial above, but configured to work with Gazebo. You can do the same planning as in the MoveIt tutorial and the arm will be commanded to move in Gazebo.
 
