@@ -5,10 +5,34 @@ This mode is useful for Kinesthetic Teaching, or teaching through guidance. As p
 This style of teaching is great for complex, repetitive motions that are difficult to program directly.
 
 ## Getting Started
-Prerequisites: TODO
+Prerequisites: An installed `svenzva_ros` codebase, a ROS ready PC, and a Revel Robot.
+
+# Teaching and playing back your first Kinesthetic Interaction
+In this tutorial we'll go through recording and playing back a wave action for the robot.
 
 ## Teaching an Interaction
-TODO
+In order to teach an interaction, the arm must be on and we must start the driver. For convenience, we'll put the arm in gravity mode when starting the driver. In one terminal, launch the Revel driver:
+
+     roslaunch svenzva_drivers svenzva_bringup.launch mode:=gravity
+
+In another terminal, we'll start the Kinesthetic Teaching Console interface with 
+     rosrun svenzva_utils kinesthetic_teaching_consolve.py
+
+which should start the interface. Your terminal should display the menu as below.
+
+<img src="http://svenzva.com/wp-content/uploads/2018/04/kt_1main.png" width="700">
+
+The first thing we need to do is to **set the interaction name**. This will be the name of the file the interaction data is saved to. Its best to have these be descriptive. 
+
+<img src="http://svenzva.com/wp-content/uploads/2018/04/kt_2setname.png" width="700">
+
+Move the cursor so that `Set interaction name` is highlighted, press Enter, enter a valid name (no './ ), and press Enter again. 
+
+Now we can navigate to the `Teaching` submenu. On the main menu screen, select `Record a new interaction` and press Enter.
+
+<img src="http://svenzva.com/wp-content/uploads/2018/04/kt_3record.png" width="700">
+
+
 
 ## Playing back an Interaction
 TODO 
