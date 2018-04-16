@@ -16,6 +16,7 @@ In order to teach an interaction, the arm must be on and we must start the drive
      roslaunch svenzva_drivers svenzva_bringup.launch mode:=gravity
 
 In another terminal, we'll start the Kinesthetic Teaching Console interface with 
+
      rosrun svenzva_utils kinesthetic_teaching_console.py
 
 which should start the interface. Your terminal should display the menu as below.
@@ -52,9 +53,11 @@ Here is a gif of what teaching the wave looks like.
 ## Playing back an interaction
 Having taught an interaction by adding robot keyframes, we can now play it back to see the fruit of our labor.
 To do this, the arm needs to be in **position control** mode. A fast way of doing this is by setting the mode when launching the driver. i.e. 
+
      roslaunch svenzva_drivers svenzva_bringup.launch mode:=position
 
 We can run the KT teaching interface in a new terminal 
+
      rosrun svenzva_utils kinesthetic_teaching_console.py
 
 Now we need to select the interaction file we want to play back. We can do this by selecting `Set interaction name` in the menu. Since we just taught a wave in the previous tutorial, that's what we'll enter here.
